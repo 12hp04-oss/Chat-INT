@@ -1,0 +1,5 @@
+{
+  "name": "Chat INT",
+  "description": "A high-intelligence, user-friendly AI assistant designed for students and professionals. Features a minimal UI, markdown support, and the powerful Gemini 3 Flash model.",
+  "requestFramePermissions": []
+}
